@@ -10,6 +10,7 @@ namespace Problem7_3
     {
         static void Main(string[] args)
         {
+            //変更を居れた！
             Calculation c = new Calculation();
             c.Number1 = 8;    //  一つ目の数をセット
             c.Number2 = 9;    //  二つ目の数をセット
